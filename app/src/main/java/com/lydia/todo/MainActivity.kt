@@ -1,14 +1,14 @@
-package com.example.todo
+package com.lydia.todo
 
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.example.todo.adapter.TaskAdapter
-import com.example.todo.data.AppDatabase
-import com.example.todo.databinding.ActivityMainBinding
-import com.example.todo.model.Task
+import com.lydia.todo.adapter.TaskAdapter
+import com.lydia.todo.data.AppDatabase
+import com.lydia.todo.databinding.ActivityMainBinding
+import com.lydia.todo.model.Task
 
 /**
  * Écran principal : affiche la liste des tâches.

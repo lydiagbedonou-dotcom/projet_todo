@@ -1,4 +1,4 @@
-package com.example.todo.model
+package com.lydia.todo.model
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

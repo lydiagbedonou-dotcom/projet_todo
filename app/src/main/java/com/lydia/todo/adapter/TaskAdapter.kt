@@ -1,11 +1,11 @@
-package com.example.todo.adapter
+package com.lydia.todo.adapter
 
 import android.graphics.Paint
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.example.todo.databinding.ItemTaskBinding
-import com.example.todo.model.Task
+import com.lydia.todo.databinding.ItemTaskBinding
+import com.lydia.todo.model.Task
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale

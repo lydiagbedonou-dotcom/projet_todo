@@ -1,10 +1,10 @@
-package com.example.todo.data
+package com.lydia.todo.data
 
 import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.Query
 import androidx.room.Update
-import com.example.todo.model.Task
+import com.lydia.todo.model.Task
 
 /**
  * DAO (Data Access Object) : contient les requêtes SQL pour la table "tasks".

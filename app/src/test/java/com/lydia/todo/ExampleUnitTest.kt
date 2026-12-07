@@ -1,4 +1,4 @@
-package com.example.todo
+package com.lydia.todo
 
 import org.junit.Test
 
