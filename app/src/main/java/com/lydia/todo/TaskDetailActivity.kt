@@ -4,6 +4,7 @@ import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.content.ContextCompat
 import com.lydia.todo.data.AppDatabase
 import com.lydia.todo.databinding.ActivityTaskDetailBinding
 import com.lydia.todo.model.Task
@@ -70,14 +71,14 @@ class TaskDetailActivity : AppCompatActivity() {
         ui.detailDescription.text =
             if (task.description.isBlank()) "(Aucune description)" else task.description
 
-        // Couleur du badge selon le statut
-        val (bgColor, textColor) = when (task.status) {
-            Task.STATUS_DONE -> "#D9EAD3" to "#38761D"
-            Task.STATUS_IN_PROGRESS -> "#FFF2CC" to "#B45F06"
-            else -> "#E8F0FE" to "#1F4E79"
+        // Badge coloré selon le statut
+        val (bgRes, textRes) = when (task.status) {
+            Task.STATUS_DONE -> R.drawable.bg_badge_done to R.color.status_done_text
+            Task.STATUS_IN_PROGRESS -> R.drawable.bg_badge_progress to R.color.status_progress_text
+            else -> R.drawable.bg_badge_todo to R.color.status_todo_text
         }
-        ui.detailStatus.setBackgroundColor(android.graphics.Color.parseColor(bgColor))
-        ui.detailStatus.setTextColor(android.graphics.Color.parseColor(textColor))
+        ui.detailStatus.setBackgroundResource(bgRes)
+        ui.detailStatus.setTextColor(ContextCompat.getColor(this, textRes))
     }
 
     /** Supprime la tâche puis ferme l'écran détail. */

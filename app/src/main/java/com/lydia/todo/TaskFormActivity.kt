@@ -48,9 +48,13 @@ class TaskFormActivity : AppCompatActivity() {
         setupDatePicker()
         setupSaveButton()
 
-        if (isEditMode()) {
+                if (isEditMode()) {
+            ui.headerTitle.text = "Modifier la tâche"
+            ui.btnSave.text = "Mettre à jour"
             loadTaskForEdition()
         } else {
+            ui.headerTitle.text = "Nouvelle tâche"
+            ui.btnSave.text = "Enregistrer"
             // Mode création : affiche la date par défaut
             ui.inputEndDate.setText(dateFormat.format(Date(selectedEndDateMillis)))
         }
