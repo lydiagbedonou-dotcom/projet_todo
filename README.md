@@ -19,7 +19,7 @@ Petite application Android de gestion de tâches (Todo), réalisée avec **Kotli
 ## Structure du projet
 
 ```
-app/src/main/java/com/example/todo/
+app/src/main/java/com/lydia/todo/
   MainActivity.kt                 # Écran liste (affichage, ajout rapide, suppression, changement de statut)
   TaskDetailActivity.kt           # Écran détail d'une tâche
   TaskFormActivity.kt             # Écran formulaire (création / édition)
