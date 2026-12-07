@@ -1,0 +1,8 @@
+Aucun plantage ni erreur inexplicable pendant le TP.
+
+Seul problème technique rencontré : la dépendance androidx.core:core-ktx 1.19.0
+exigeait une compilation avec Android SDK 37 / AGP 9.1.0. Corrigé en passant
+coreKtx à 1.13.1 dans gradle/libs.versions.toml.
+
+Le view binding a été activé avec buildFeatures { viewBinding = true } dans
+app/build.gradle.kts (nécessaire pour les activités du TP).
