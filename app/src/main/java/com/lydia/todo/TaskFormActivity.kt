@@ -1,4 +1,4 @@
-package com.example.todo
+package com.lydia.todo
 
 import android.app.DatePickerDialog
 import android.app.TimePickerDialog
@@ -6,9 +6,9 @@ import android.os.Bundle
 import android.widget.ArrayAdapter
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import com.example.todo.data.AppDatabase
-import com.example.todo.databinding.ActivityTaskFormBinding
-import com.example.todo.model.Task
+import com.lydia.todo.data.AppDatabase
+import com.lydia.todo.databinding.ActivityTaskFormBinding
+import com.lydia.todo.model.Task
 import java.text.SimpleDateFormat
 import java.util.Calendar
 import java.util.Date

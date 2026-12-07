@@ -1,12 +1,12 @@
-package com.example.todo
+package com.lydia.todo
 
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import com.example.todo.data.AppDatabase
-import com.example.todo.databinding.ActivityTaskDetailBinding
-import com.example.todo.model.Task
+import com.lydia.todo.data.AppDatabase
+import com.lydia.todo.databinding.ActivityTaskDetailBinding
+import com.lydia.todo.model.Task
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
